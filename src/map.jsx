@@ -4,7 +4,7 @@
 import React from 'react';
 import mapboxgl from 'mapbox-gl';
 
-mapboxgl.accessToken = "pk.eyJ1IjoiamptZWxvbnMiLCJhIjoiY2w2cGRuOTN1MDJ6NTNjanZib2tlcGtpYyJ9.FfmnDYcir75Ttra7-4APcQ";
+mapboxgl.accessToken = process.env.REACT_APP_MAPBOX_TOKEN;
 const mapboxStyle = "mapbox://styles/jjmelons/cl6pk0ila006k15pc5pzb14j2";
 const center = [-117.1611, 32.7157]; // San Diego
 

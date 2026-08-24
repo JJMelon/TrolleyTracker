@@ -4,6 +4,10 @@ node_modules/
 # production build
 build/
 
+# environment secrets
+.env.local
+.env.*.local
+
 # Python
 backend/.env
 backend/__pycache__/
