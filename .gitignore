@@ -1,0 +1,10 @@
+# dependencies
+node_modules/
+
+# production build
+build/
+
+# Python
+backend/.env
+backend/__pycache__/
+backend/*.pyc
