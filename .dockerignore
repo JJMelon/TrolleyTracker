@@ -1,0 +1,7 @@
+node_modules/
+build/
+backend/venv_trolley/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+.git/

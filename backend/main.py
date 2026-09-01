@@ -18,6 +18,7 @@ load_dotenv()
 MTS_API_KEY = os.getenv("MTS_API_KEY")
 MTS_URL = "https://realtime.sdmts.com/api/api/gtfs_realtime/vehicle-positions-for-agency/MTS.pb"
 USE_TEST_DATA_DEFAULT = os.getenv("USE_TEST_DATA", "false").lower() == "true"
+ALLOWED_ORIGIN = os.getenv("ALLOWED_ORIGIN", "http://localhost:3000")
 DEBUG = True
 
 ROUTE_NAMES = {
@@ -108,7 +109,7 @@ app = FastAPI(title="TrolleyTracker API")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],
+    allow_origins=[ALLOWED_ORIGIN],
     allow_methods=["GET"],
     allow_headers=["*"],
 )
